@@ -1,0 +1,34 @@
+{
+  "rules": {
+    "detections": {
+      ".read":  "auth == null",
+      ".write": "auth == null",
+      "$id": {
+        ".validate": "newData.hasChild('faceDetected') && newData.hasChild('attentionEvent')"
+      }
+    },
+    "commands": {
+      ".read":  "auth == null",
+      ".write": "auth == null",
+      "$id": {
+        ".validate": "newData.hasChild('questionIndex') && newData.hasChild('status') && newData.hasChild('actuator')"
+      }
+    },
+    "responses": {
+      ".read":  "auth == null",
+      ".write": "auth == null"
+    },
+    "heartRate": {
+      ".read":  "auth == null",
+      ".write": "auth == null"
+    },
+    "actuatorState": {
+      ".read":  "auth == null",
+      ".write": "auth == null"
+    },
+    "meta": {
+      ".read":  "auth == null",
+      ".write": "auth == null"
+    }
+  }
+}

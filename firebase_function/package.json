@@ -1,0 +1,14 @@
+{
+  "name": "patient-monitor",
+  "description": "Firebase Cloud Functions — Patient Monitor v2",
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": { "node": "18" },
+  "dependencies": {
+    "firebase-admin": "^12.0.0",
+    "firebase-functions": "^6.0.0"
+  }
+}
