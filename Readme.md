@@ -9,4 +9,5 @@ patient_monitor_v2/
 │   └── database.rules.json        ← Realtime DB rules
 ├── ml_training/
 │   └── download_model.py          ← downloads + converts Google's model
+├── mobile_app/                    ← phone app (Expo), from NeuroVoiceHealth
 └── README.md                      ← this file

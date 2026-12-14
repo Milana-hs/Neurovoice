@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heart Health UI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f5f7;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 360px;
+  background: #fff;
+  border-radius: 30px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 10px 0 15px;
+}
+
+.main-card {
+  background: #cfe3c4;
+  border-radius: 20px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.main-card-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.badge {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.main-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.main-card p {
+  font-size: 12px;
+  color: #555;
+}
+
+.button {
+  background: #fff;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-size: 12px;
+  width: fit-content;
+}
+
+.heart-img {
+  width: 90px;
+  height: 90px;
+  background: #e9efe6;
+  border-radius: 15px;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.stat-card {
+  flex: 1;
+  background: #f1f1f1;
+  border-radius: 18px;
+  padding: 15px;
+}
+
+.stat-card h4 {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.doctor-card {
+  background: #ffe58a;
+  border-radius: 20px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.doctor-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.doctor-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.doctor-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.doctor-info p {
+  font-size: 12px;
+  color: #555;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  background: #111;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.nav-icon {
+  width: 35px;
+  height: 35px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.nav-icon.active {
+  background: #111;
+  border: 2px solid #fff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <div class="header-left">
+      <div class="avatar"></div>
+      <p>Hello, Jacob!</p>
+    </div>
+    🔔
+  </div>
+
+  <div class="title">Heart Health</div>
+
+  <div class="main-card">
+    <div class="main-card-left">
+      <div class="badge">❤</div>
+      <h3>Health</h3>
+      <p>Last diagnosis of heart 3 days ago</p>
+      <div class="button">Diagnostic</div>
+    </div>
+    <div class="heart-img"></div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card">
+      <h4>Heart pressure</h4>
+      <div class="stat-value">123 / 80</div>
+    </div>
+
+    <div class="stat-card">
+      <h4>Heart rhythm</h4>
+      <div class="stat-value">67 / min</div>
+    </div>
+  </div>
+
+  <div class="doctor-card">
+    <div class="doctor-left">
+      <div class="doctor-avatar"></div>
+      <div class="doctor-info">
+        <h4>Robert Fox</h4>
+        <p>Cardiologist</p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <div class="action-btn">💬</div>
+      <div class="action-btn">📞</div>
+    </div>
+  </div>
+
+  <div class="navbar">
+    <div class="nav-icon active"></div>
+    <div class="nav-icon"></div>
+    <div class="nav-icon"></div>
+    <div class="nav-icon"></div>
+  </div>
+
+</div>
+
+</body>
+</html>
